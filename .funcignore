@@ -1,0 +1,7 @@
+.git*
+.github/
+.node-version
+.vscode/
+test/
+README.md
+local.settings.json

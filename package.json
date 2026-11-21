@@ -1,0 +1,19 @@
+{
+  "name": "vex-identity-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Monitor independiente del JWKS del emisor OIDC de vex (Azure Functions, timer)",
+  "main": "src/functions/*.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@azure/functions": "4.17.1",
+    "@azure/identity": "4.14.1",
+    "@azure/keyvault-keys": "4.10.2"
+  }
+}
